@@ -224,7 +224,6 @@ def build_list_view():
     kb.append([InlineKeyboardButton("➕ Add More", callback_data="menu:add")])
     kb.append([InlineKeyboardButton("🔙 Back", callback_data="menu:main")])
     return "\n".join(lines), InlineKeyboardMarkup(kb)
-
 # ---------- Config screen ----------
 async def send_config_screen(target, ctx, edit=False):
     copy_on = ctx.user_data.get("copy_enabled", True)
